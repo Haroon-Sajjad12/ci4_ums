@@ -1,0 +1,280 @@
+CRITICAL - 2026-01-07 03:48:45 --> Invalid file: pages/tasks/create_assignment.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/tasks/create_assignment.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/create_assignment', [], true)
+ 3 APPPATH\Controllers\Main.php(200): view('pages/tasks/create_assignment', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->create_assignment()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 15:50:30 --> Invalid file: pages/tasks/create_assignment.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/tasks/create_assignment.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/create_assignment', [], true)
+ 3 APPPATH\Controllers\Main.php(200): view('pages/tasks/create_assignment', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->create_assignment()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 15:55:53 --> Invalid file: pages/tasks/create_assignment.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/tasks/create_assignment.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/create_assignment', [], true)
+ 3 APPPATH\Controllers\Main.php(200): view('pages/tasks/create_assignment', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->create_assignment()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 15:55:59 --> Invalid file: pages/tasks/create_assignment.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/tasks/create_assignment.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/create_assignment', [], true)
+ 3 APPPATH\Controllers\Main.php(200): view('pages/tasks/create_assignment', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->create_assignment()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 16:03:37 --> Invalid file: pages/assignments/create_assignment.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/assignments/create_assignment.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/assignments/create_assignment', [], true)
+ 3 APPPATH\Controllers\Main.php(203): view('pages/assignments/create_assignment', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->create_assignment()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 16:03:41 --> Invalid file: pages/assignments/create_assignment.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/assignments/create_assignment.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/assignments/create_assignment', [], true)
+ 3 APPPATH\Controllers\Main.php(203): view('pages/assignments/create_assignment', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->create_assignment()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 17:26:51 --> There is no data to update.
+in SYSTEMPATH\BaseModel.php on line 846.
+ 1 SYSTEMPATH\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\Main.php(346): CodeIgniter\Model->update('2', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->mark_submission('2')
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 17:56:02 --> There is no data to update.
+in SYSTEMPATH\BaseModel.php on line 846.
+ 1 SYSTEMPATH\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\Main.php(346): CodeIgniter\Model->update('2', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->mark_submission('2')
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 17:57:50 --> There is no data to update.
+in SYSTEMPATH\BaseModel.php on line 846.
+ 1 SYSTEMPATH\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\Main.php(356): CodeIgniter\Model->update('2', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->mark_submission('2')
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 17:57:54 --> There is no data to update.
+in SYSTEMPATH\BaseModel.php on line 846.
+ 1 SYSTEMPATH\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\Main.php(356): CodeIgniter\Model->update('2', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->mark_submission('2')
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 18:02:58 --> There is no data to update.
+in SYSTEMPATH\BaseModel.php on line 846.
+ 1 SYSTEMPATH\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\Main.php(355): CodeIgniter\Model->update('2', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->mark_submission('2')
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-07 18:06:14 --> Unknown column 'score' in 'field list'
+CRITICAL - 2026-01-07 18:06:14 --> Unknown column 'score' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `assignment_submissions` SET `score` = \'10\', `status` = \'approved\', `updated_at` = \'2026-01-07 18:06:14\'
+WHERE `assignment_submissions`.`id` IN (\'2\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `assignment_submissions` SET `score` = \'10\', `status` = \'approved\', `updated_at` = \'2026-01-07 18:06:14\'
+WHERE `assignment_submissions`.`id` IN (\'2\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `assignment_submissions` SET `score` = \'10\', `status` = \'approved\', `updated_at` = \'2026-01-07 18:06:14\'
+WHERE `assignment_submissions`.`id` IN (\'2\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2046): CodeIgniter\Database\BaseConnection->query('UPDATE `assignment_submissions` SET `score` = :score:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `assignment_submissions`.`id` IN :assignment_submissions.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(337): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(865): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Main.php(355): CodeIgniter\Model->update('2', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->mark_submission('2')
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-07 18:07:32 --> Unknown column 'updated_at' in 'field list'
+CRITICAL - 2026-01-07 18:07:32 --> Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `assignment_submissions` SET `score` = \'10\', `status` = \'approved\', `updated_at` = \'2026-01-07 18:07:32\'
+WHERE `assignment_submissions`.`id` IN (\'2\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `assignment_submissions` SET `score` = \'10\', `status` = \'approved\', `updated_at` = \'2026-01-07 18:07:32\'
+WHERE `assignment_submissions`.`id` IN (\'2\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `assignment_submissions` SET `score` = \'10\', `status` = \'approved\', `updated_at` = \'2026-01-07 18:07:32\'
+WHERE `assignment_submissions`.`id` IN (\'2\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2046): CodeIgniter\Database\BaseConnection->query('UPDATE `assignment_submissions` SET `score` = :score:, `status` = :status:, `updated_at` = :updated_at:
+WHERE `assignment_submissions`.`id` IN :assignment_submissions.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(337): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(865): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Main.php(355): CodeIgniter\Model->update('2', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->mark_submission('2')
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 18:10:06 --> Class "App\Models\AssignmentSubmissionModel" not found
+in APPPATH\Controllers\Main.php on line 352.
+ 1 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->mark_submission('2')
+ 2 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 18:10:08 --> Class "App\Models\AssignmentSubmissionModel" not found
+in APPPATH\Controllers\Main.php on line 299.
+ 1 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 2 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 18:10:17 --> Class "App\Models\AssignmentSubmissionModel" not found
+in APPPATH\Controllers\Main.php on line 299.
+ 1 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 2 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-07 18:18:56 --> Unknown column 'assignment_submissions.user_id' in 'on clause'
+CRITICAL - 2026-01-07 18:18:56 --> Unknown column 'assignment_submissions.user_id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`user_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`user_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`user_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`user_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(222): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Main.php(304): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 9 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+10 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-07 18:26:20 --> Unknown column 'assignment_submissions.user_id' in 'on clause'
+CRITICAL - 2026-01-07 18:26:20 --> Unknown column 'assignment_submissions.user_id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`user_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`user_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`user_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`user_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(222): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Main.php(306): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 9 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+10 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-01-07 18:31:08 --> Unknown column 'assignment_submissions.submitted_at' in 'order clause'
+CRITICAL - 2026-01-07 18:31:08 --> Unknown column 'assignment_submissions.submitted_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`student_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`student_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`student_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT `assignment_submissions`.*, `assignments`.`title` as `assignment_title`, `users`.`name` as `user_name`
+FROM `assignment_submissions`
+JOIN `assignments` ON `assignments`.`id` = `assignment_submissions`.`assignment_id`
+JOIN `users` ON `users`.`id` = `assignment_submissions`.`student_id`
+ORDER BY `assignment_submissions`.`submitted_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(222): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Main.php(306): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 9 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+10 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 18:34:32 --> Class "App\Controllers\AssignmentSubmissionModel" not found
+in APPPATH\Controllers\Main.php on line 300.
+ 1 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 2 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 18:35:34 --> Class "App\Controllers\AssignmentSubmissionModel" not found
+in APPPATH\Controllers\Main.php on line 300.
+ 1 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 2 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 18:35:38 --> Class "App\Controllers\AssignmentSubmissionModel" not found
+in APPPATH\Controllers\Main.php on line 300.
+ 1 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 2 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 18:36:11 --> Class "App\Controllers\AssignmentSubmissionModel" not found
+in APPPATH\Controllers\Main.php on line 300.
+ 1 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 2 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-07 19:05:02 --> Undefined array key "user_name"
+in APPPATH\Views\pages\assignments\all_submissions.php on line 31.
+ 1 APPPATH\Views\pages\assignments\all_submissions.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "user_name"', 'APPPATH\\Views\\pages\\assignments\\all_submissions.php', 31)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\assignments\\all_submissions.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/assignments/all_submissions', [], true)
+ 5 APPPATH\Controllers\Main.php(315): view('pages/assignments/all_submissions', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->all_submissions()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,523 @@
+CRITICAL - 2025-12-31 02:13:19 --> Call to undefined method App\Models\TaskModel::getTasksByUser
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(66): CodeIgniter\Model->__call('getTasksByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:13:26 --> Call to undefined method App\Models\TaskModel::getTasksByUser
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(66): CodeIgniter\Model->__call('getTasksByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:13:37 --> Call to undefined method App\Models\TaskModel::getTasksByUser
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(66): CodeIgniter\Model->__call('getTasksByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:13:39 --> Call to undefined method App\Models\TaskModel::getTasksByUser
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(66): CodeIgniter\Model->__call('getTasksByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:25:14 --> Call to undefined method App\Models\TaskModel::getTasksByUser
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(66): CodeIgniter\Model->__call('getTasksByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:25:25 --> Call to undefined method App\Models\TaskModel::getTasksByUser
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(66): CodeIgniter\Model->__call('getTasksByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:25:43 --> Call to undefined method App\Models\TaskModel::getTasksByUser
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(66): CodeIgniter\Model->__call('getTasksByUser', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:31:20 --> Undefined array key "assigned_by_name"
+in APPPATH\Views\pages\home.php on line 204.
+ 1 APPPATH\Views\pages\home.php(204): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "assigned_by_name"', 'APPPATH\\Views\\pages\\home.php', 204)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(72): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:33:37 --> Undefined array key "due_date"
+in APPPATH\Views\pages\home.php on line 214.
+ 1 APPPATH\Views\pages\home.php(214): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "due_date"', 'APPPATH\\Views\\pages\\home.php', 214)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(72): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 02:33:40 --> Undefined array key "due_date"
+in APPPATH\Views\pages\home.php on line 214.
+ 1 APPPATH\Views\pages\home.php(214): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "due_date"', 'APPPATH\\Views\\pages\\home.php', 214)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(72): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:07:37 --> Undefined variable $session
+in APPPATH\Views\pages\home.php on line 6.
+ 1 APPPATH\Views\pages\home.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\pages\\home.php', 6)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:07:44 --> Undefined variable $session
+in APPPATH\Views\pages\home.php on line 6.
+ 1 APPPATH\Views\pages\home.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\pages\\home.php', 6)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:07:45 --> Undefined variable $session
+in APPPATH\Views\pages\home.php on line 6.
+ 1 APPPATH\Views\pages\home.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\pages\\home.php', 6)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:09:47 --> Cannot use isset() on the result of an expression (you can use "null !== expression" instead)
+in APPPATH\Views\pages\home.php on line 168.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-31 03:09:49 --> Cannot use isset() on the result of an expression (you can use "null !== expression" instead)
+in APPPATH\Views\pages\home.php on line 168.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-31 03:13:26 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 6 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:13:28 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 6 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:16:10 --> Undefined array key "due_date"
+in APPPATH\Views\pages\home.php on line 147.
+ 1 APPPATH\Views\pages\home.php(147): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "due_date"', 'APPPATH\\Views\\pages\\home.php', 147)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:16:25 --> Undefined array key "due_date"
+in APPPATH\Views\pages\home.php on line 147.
+ 1 APPPATH\Views\pages\home.php(147): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "due_date"', 'APPPATH\\Views\\pages\\home.php', 147)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:16:26 --> Undefined array key "due_date"
+in APPPATH\Views\pages\home.php on line 147.
+ 1 APPPATH\Views\pages\home.php(147): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "due_date"', 'APPPATH\\Views\\pages\\home.php', 147)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:18:31 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 6 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:19:59 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 6 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:20:00 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 6 APPPATH\Controllers\Main.php(63): view('pages/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 03:51:07 --> Undefined variable $all_users
+in APPPATH\Views\pages\home.php on line 103.
+ 1 APPPATH\Views\pages\home.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $all_users', 'APPPATH\\Views\\pages\\home.php', 103)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(67): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 04:22:31 --> Call to undefined method App\Models\UserModel::getAllUsersExceptAdmin
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(64): CodeIgniter\Model->__call('getAllUsersExceptAdmin', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 04:22:39 --> Call to undefined method App\Models\UserModel::getAllUsersExceptAdmin
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(64): CodeIgniter\Model->__call('getAllUsersExceptAdmin', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 04:22:40 --> Call to undefined method App\Models\UserModel::getAllUsersExceptAdmin
+in SYSTEMPATH\Model.php on line 773.
+ 1 APPPATH\Controllers\Main.php(64): CodeIgniter\Model->__call('getAllUsersExceptAdmin', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 3 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 4 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 04:49:10 --> Undefined variable $users
+in APPPATH\Views\pages\home.php on line 61.
+ 1 APPPATH\Views\pages\home.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'APPPATH\\Views\\pages\\home.php', 61)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/home', [], true)
+ 5 APPPATH\Controllers\Main.php(67): view('pages/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 05:00:38 --> Class "App\Models\TaskModel" not found
+in APPPATH\Controllers\Main.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(858): App\Controllers\Main->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 15:05:44 --> Invalid file: tasks/create.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('tasks/create.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('tasks/create', [], true)
+ 3 APPPATH\Controllers\Task.php(26): view('tasks/create', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 15:12:08 --> Invalid file: tasks/create.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('tasks/create.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('tasks/create', [], true)
+ 3 APPPATH\Controllers\Task.php(24): view('tasks/create', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 15:14:09 --> Invalid file: tasks/create.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('tasks/create.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('tasks/create', [], true)
+ 3 APPPATH\Controllers\Task.php(24): view('tasks/create', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 15:19:02 --> Invalid file: tasks/create.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('tasks/create.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('tasks/create', [], true)
+ 3 APPPATH\Controllers\Task.php(24): view('tasks/create', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 15:39:04 --> Invalid file: tasks/pages/create.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('tasks/pages/create.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('tasks/pages/create', [], true)
+ 3 APPPATH\Controllers\Task.php(28): view('tasks/pages/create', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 15:41:21 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/create', [], true)
+ 6 APPPATH\Controllers\Task.php(28): view('pages/tasks/create', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 15:45:16 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/create', [], true)
+ 6 APPPATH\Controllers\Task.php(28): view('pages/tasks/create', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 16:02:35 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/create', [], true)
+ 6 APPPATH\Controllers\Task.php(27): view('pages/tasks/create', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-31 17:17:21 --> Column 'priority' cannot be null
+CRITICAL - 2025-12-31 17:17:21 --> Column 'priority' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:17:21\', \'2025-12-31 17:17:21\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:17:21\', \'2025-12-31 17:17:21\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:17:21\', \'2025-12-31 17:17:21\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1904): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (:title:, :description:, :assigned_to:, :created_by:, :status:, :priority:, :due_date:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(278): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(738): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(666): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Task.php(44): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->store()
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-31 17:23:17 --> Column 'priority' cannot be null
+CRITICAL - 2025-12-31 17:23:17 --> Column 'priority' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:23:17\', \'2025-12-31 17:23:17\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:23:17\', \'2025-12-31 17:23:17\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:23:17\', \'2025-12-31 17:23:17\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1904): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (:title:, :description:, :assigned_to:, :created_by:, :status:, :priority:, :due_date:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(278): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(738): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(666): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Task.php(44): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->store()
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-31 17:23:20 --> Column 'priority' cannot be null
+CRITICAL - 2025-12-31 17:23:20 --> Column 'priority' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:23:20\', \'2025-12-31 17:23:20\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:23:20\', \'2025-12-31 17:23:20\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (\'aww\', \'dfr\', \'8\', \'1\', \'pending\', NULL, \'2026-01-01\', \'2025-12-31 17:23:20\', \'2025-12-31 17:23:20\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1904): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `created_at`, `updated_at`) VALUES (:title:, :description:, :assigned_to:, :created_by:, :status:, :priority:, :due_date:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(278): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(738): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(666): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Task.php(44): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->store()
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-31 18:57:04 --> Unknown column 'user_notes' in 'field list'
+CRITICAL - 2025-12-31 18:57:04 --> Unknown column 'user_notes' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `user_notes`, `progress`, `created_at`, `updated_at`) VALUES (\'hello\', \'gfhfgf\', \'7\', \'1\', \'pending\', \'medium\', \'2026-01-01\', \'\', 0, \'2025-12-31 18:57:04\', \'2025-12-31 18:57:04\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `user_notes`, `progress`, `created_at`, `updated_at`) VALUES (\'hello\', \'gfhfgf\', \'7\', \'1\', \'pending\', \'medium\', \'2026-01-01\', \'\', 0, \'2025-12-31 18:57:04\', \'2025-12-31 18:57:04\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `user_notes`, `progress`, `created_at`, `updated_at`) VALUES (\'hello\', \'gfhfgf\', \'7\', \'1\', \'pending\', \'medium\', \'2026-01-01\', \'\', 0, \'2025-12-31 18:57:04\', \'2025-12-31 18:57:04\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1904): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tasks` (`title`, `description`, `assigned_to`, `created_by`, `status`, `priority`, `due_date`, `user_notes`, `progress`, `created_at`, `updated_at`) VALUES (:title:, :description:, :assigned_to:, :created_by:, :status:, :priority:, :due_date:, :user_notes:, :progress:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(278): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(738): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(666): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Task.php(49): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->store()
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 19:00:07 --> Invalid file: pages/user_dashboard.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/user_dashboard.php')
+ 2 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/user_dashboard', [], true)
+ 3 APPPATH\Controllers\Main.php(91): view('pages/user_dashboard', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Main->index()
+ 5 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Main))
+ 6 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-31 19:11:41 --> Unknown column 'progress' in 'field list'
+CRITICAL - 2025-12-31 19:11:41 --> Unknown column 'progress' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:11:41\'
+WHERE `tasks`.`id` IN (\'9\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:11:41\'
+WHERE `tasks`.`id` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:11:41\'
+WHERE `tasks`.`id` IN (\'9\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2046): CodeIgniter\Database\BaseConnection->query('UPDATE `tasks` SET `status` = :status:, `progress` = :progress:, `updated_at` = :updated_at:
+WHERE `tasks`.`id` IN :tasks.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(337): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(865): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Task.php(165): CodeIgniter\Model->update('9', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->mark_completed('9')
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-31 19:12:09 --> Unknown column 'progress' in 'field list'
+CRITICAL - 2025-12-31 19:12:09 --> Unknown column 'progress' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:09\'
+WHERE `tasks`.`id` IN (\'9\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:09\'
+WHERE `tasks`.`id` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:09\'
+WHERE `tasks`.`id` IN (\'9\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2046): CodeIgniter\Database\BaseConnection->query('UPDATE `tasks` SET `status` = :status:, `progress` = :progress:, `updated_at` = :updated_at:
+WHERE `tasks`.`id` IN :tasks.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(337): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(865): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Task.php(165): CodeIgniter\Model->update('9', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->mark_completed('9')
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-31 19:12:18 --> Unknown column 'progress' in 'field list'
+CRITICAL - 2025-12-31 19:12:18 --> Unknown column 'progress' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:18\'
+WHERE `tasks`.`id` IN (\'9\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:18\'
+WHERE `tasks`.`id` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:18\'
+WHERE `tasks`.`id` IN (\'9\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2046): CodeIgniter\Database\BaseConnection->query('UPDATE `tasks` SET `status` = :status:, `progress` = :progress:, `updated_at` = :updated_at:
+WHERE `tasks`.`id` IN :tasks.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(337): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(865): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Task.php(165): CodeIgniter\Model->update('9', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->mark_completed('9')
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-31 19:12:25 --> Unknown column 'progress' in 'field list'
+CRITICAL - 2025-12-31 19:12:25 --> Unknown column 'progress' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:25\'
+WHERE `tasks`.`id` IN (\'9\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(695): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:25\'
+WHERE `tasks`.`id` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(609): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tasks` SET `status` = \'completed\', `progress` = 100, `updated_at` = \'2025-12-31 19:12:25\'
+WHERE `tasks`.`id` IN (\'9\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2046): CodeIgniter\Database\BaseConnection->query('UPDATE `tasks` SET `status` = :status:, `progress` = :progress:, `updated_at` = :updated_at:
+WHERE `tasks`.`id` IN :tasks.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(337): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(865): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(692): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Task.php(165): CodeIgniter\Model->update('9', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->mark_completed('9')
+10 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+11 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 19:12:53 --> Undefined array key "progress"
+in APPPATH\Views\pages\tasks\my_tasks.php on line 100.
+ 1 APPPATH\Views\pages\tasks\my_tasks.php(100): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "progress"', 'APPPATH\\Views\\pages\\tasks\\my_tasks.php', 100)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\tasks\\my_tasks.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/my_tasks', [], true)
+ 5 APPPATH\Controllers\Task.php(87): view('pages/tasks/my_tasks', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->myTasks()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 19:12:58 --> Undefined array key "progress"
+in APPPATH\Views\pages\tasks\my_tasks.php on line 100.
+ 1 APPPATH\Views\pages\tasks\my_tasks.php(100): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "progress"', 'APPPATH\\Views\\pages\\tasks\\my_tasks.php', 100)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\pages\\tasks\\my_tasks.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/my_tasks', [], true)
+ 5 APPPATH\Controllers\Task.php(87): view('pages/tasks/my_tasks', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->myTasks()
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 8 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-31 21:07:43 --> Undefined variable $session
+in APPPATH\Views\layouts\main.php on line 24.
+ 1 APPPATH\Views\layouts\main.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'APPPATH\\Views\\layouts\\main.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\layouts\\main.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layouts/main', [], true)
+ 5 SYSTEMPATH\Common.php(1135): CodeIgniter\View\View->render('pages/tasks/create', [], true)
+ 6 APPPATH\Controllers\Task.php(28): view('pages/tasks/create', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(896): App\Controllers\Task->create()
+ 8 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Task))
+ 9 SYSTEMPATH\CodeIgniter.php(349): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(55): CodeIgniter\CodeIgniter->run()
